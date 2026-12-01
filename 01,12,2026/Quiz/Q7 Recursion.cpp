@@ -1,0 +1,1 @@
+// Write a recursive C++ function named reverseNumber() that accepts a positive integer and returns the number with its digits reversed. Do not use strings or loops to reverse the number. You may use an additional parameter or a helper function. Example: Input: 1234 Output: 4321

@@ -1,0 +1,1 @@
+// Write a C++ program that accepts a sentence from the user and counts: (a) the number of vowels; (b) the number of consonants; and (c) the number of spaces. Ignore uppercase and lowercase differences. Count consonants only among alphabetic letters.

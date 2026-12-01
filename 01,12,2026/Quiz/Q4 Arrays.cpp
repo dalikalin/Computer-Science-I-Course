@@ -1,0 +1,1 @@
+// Write a C++ program that stores 10 integers in an array and performs the following operations: (a) count the positive, negative, and zero elements; (b) find the second-largest distinct element; and (c) display the array in reverse order. If no second-largest distinct value exists, display a message.

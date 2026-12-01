@@ -1,0 +1,1 @@
+// Write a C++ program that stores 8 integers in an array. Sort the array in ascending order using Bubble Sort. Then ask the user to enter a number and search for it using Binary Search. Display whether the number exists in the array.

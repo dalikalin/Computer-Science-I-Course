@@ -1,0 +1,1 @@
+// Write a C++ program that takes a positive integer n from the user and calculates the sum of all numbers divisible by 3 between 1 and n. Example: Input: 12 Output: 30

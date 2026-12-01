@@ -1,0 +1,1 @@
+// Write a C++ function named isPrime() that accepts an integer and returns true if the number is prime and false otherwise. Call the function from main() and display the result.
